@@ -1,0 +1,19 @@
+{
+  "name": "m6-ae5-individual",
+  "version": "1.0.0",
+  "description": "Actividad ae5 individual de Bootcamp Fullstack JS con Skillnest",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Sebastián Gallegos Frías",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
